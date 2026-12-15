@@ -21,8 +21,10 @@ const LIST_OPTIONS = [
 		))}
 	</ul>
 </div>
-<div class="years-navbar">
-	<YearsNavbar listYears={listYears}></YearsNavbar>
+<div class="year-navbar">
+	<div class="year-navbar-inner">
+		<YearsNavbar listYears={listYears}></YearsNavbar>
+	</div>
 </div>
 
 <script>
@@ -44,8 +46,7 @@ const LIST_OPTIONS = [
 	}	
 	// Seleccionamos todos los span de los años
 	const options = document.querySelectorAll<HTMLElement>('.list-options li');
-	const yearsNavbar = document.querySelector<HTMLElement>('.years-navbar');
-	console.log("🚀 ~ yearsNavbar:", yearsNavbar)
+	const yearsNavbar = document.querySelector<HTMLElement>('.year-navbar');
 	// Mostramos como estado inicial el historial
 	let selectedOption: string = 'reviews';
 	updateSelectedOptionStyle(selectedOption);
