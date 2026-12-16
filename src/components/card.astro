@@ -21,13 +21,20 @@ const platformLogoPath: string = `${BASE_URL}/images/platforms/${platform}.svg`;
 ---
 
 <a data-year={finishedAt.getFullYear()} href={`${BASE_URL}reviews/${game.id}/`} class="card">
-    <img src={coverPath} alt={`Portada de ${title}`} class="cover"/>
-    <div class="info">
-        <h1>{title}</h1>
-        <span
-            class="platform"
-            style={`--icon: url(${platformLogoPath})`}>
-        </span>
+    <div class="header">
         <h4 class="date">{finishedAt.toLocaleDateString('es-ES')}</h4>
+    </div>
+    <div class="body">
+        <img src={coverPath} alt={`Portada de ${title}`} class="cover"/>
+        <div class="info">
+            <h1>{title}</h1>
+            <span
+                class="platform"
+                style={`--icon: url(${platformLogoPath})`}>
+            </span>
+        </div>
+    </div>
+    <div class="footer">
+
     </div>
 </a>
