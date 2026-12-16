@@ -210,9 +210,11 @@ span {
 .summary-card {
     display: flex;
     max-width: 350px;
-    background-color: rgba(0, 0, 0, 0.4);
-    border: 1px solid rgba(255, 255, 255, 0.5);
-    border-radius: 12px;
+    background-color: #FFFFFF;
+    color: #111;
+    border: 3px solid #111;
+    border-radius: 10px;
+    box-shadow: 6px 6px 0 #FF2D3D, 0 0 22px rgba(255,45,61,0.5);
     padding: 10px;
     text-decoration: none;
     transition: all 0.3s cubic-bezier(0.25, 0.45, 0.45, 0.95);
@@ -537,7 +539,7 @@ span {
         display: grid;
         grid-template-columns: auto auto auto;
         justify-content: space-between;
-        gap: 15px;
+        gap: 20px;
         padding: 30px;
     }
     /* Review style */
