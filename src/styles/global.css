@@ -179,6 +179,7 @@ span {
         .cover {
             margin: 0 10px;
             border-radius: 6px;
+            border: 3px solid #111;
         }
         .info {
             display: grid;
@@ -367,11 +368,18 @@ span {
     }
     /* Navbar style */
     .navbar {
-        .list-years, .list-options {
+        .list-options {
+            margin-top: 15px;
+            li {
+                font-size: 14px;
+            }
+        }        
+        .list-years{
             gap: 10px;
             margin-top: 15px;
             li {
-                font-size: 20px;
+                font-size: 12px;
+                padding: 5px 9px;
             }
         }
     }
@@ -416,9 +424,9 @@ span {
     }
 
     /* Review style*/
-    .container {
+    /* .container {
         padding: 15px;
-    }
+    } */
     .review-header {
         width: auto;
         height: auto;
