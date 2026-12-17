@@ -28,32 +28,40 @@ const platformLogoPath: string = `${base}/images/platforms/${platform}.svg`;
     <Head title={`${title} — HinoGames`}></Head>
   </head>
 	<body>
-    <Header></Header>
     <div class="container">
-      <header class="review-header">
-        <img src={coverPath} alt={`Portada de ${title}`} class="cover"/>
-        <div class="info-game">
-          <h1>{title}</h1>
-          <span class="platform" style={`--icon: url(${platformLogoPath})`}></span>
-          <ruby class="releaseDate">
-            <span>Fecha de lanzamiento:</span>
-            <h4 class="date">{releaseDate}</h4>
-          </ruby>                 
-          <ruby class="developer">
-            <span>Desarolladora:</span>
-            <h4 class="date">{developer}</h4>
-          </ruby>          
-          <ruby class="finishedAt">
-            <span>Terminado:</span>
-            <h4 class="date">{finishedAt.toLocaleDateString('es-ES')}</h4>
-          </ruby>
+      <Header></Header>
+      <div class="container-review">
+        <div class="review-header">
+          <div class="header"></div>
+          <div class="body">
+            <img src={coverPath} alt={`Portada de ${title}`} class="cover"/>
+            <div class="info-game">
+              <h1>{title}</h1>
+              <span class="platform" style={`--icon: url(${platformLogoPath})`}></span>
+              <div class="data-game">
+                <div class="releaseDate">
+                  <span>LANZAMIENTO</span>
+                  <h4 class="date">{releaseDate}</h4>
+                </div>                 
+                <div class="developer">
+                  <span>DESARROLLADORA</span>
+                  <h4 class="date">{developer}</h4>
+                </div>    
+                <div class="finishedAt">
+                  <span>TERMINADO</span>
+                  <h4 class="date">{finishedAt.toLocaleDateString('es-ES')}</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="footer"></div>
         </div>
-      </header>
 
-      <article class="review-body">
-        <!-- Donde se inyecta el Content pasado por el padre -->
-        <slot /> 
-      </article>
+        <article class="review-body">
+          <!-- Donde se inyecta el Content pasado por el padre -->
+          <slot /> 
+        </article>
+      </div>      
     </div>
 	</body>
 </html>
