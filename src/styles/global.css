@@ -325,24 +325,40 @@ span {
     }
     .review-body {
         display: grid;
+        justify-content: center;
         max-width: 900px;
         gap: 20px;
-        background-color: rgba(0, 0, 0, .4);
-        border: 1px solid white;
+        background: #14141C;
+        border: 3px solid #2A2A36;
         border-radius: 12px;
-        padding: 20px;
+        padding: 56px 24px 30px;
         p {
-            display: grid;
+            max-width: 720px;
             font-size: 18px;
             font-family: var(--font-space-grotesk);
+            color: #D8D8E0;
             img {
-                justify-self: center;
+                      display: block;
+      margin: 14px auto 40px;   /* auto a los lados: lo centra sin grid */
+                background: #1E1E28;
+                border: 3px solid #33333F;
+                border-radius: 18px;
+                padding: 18px;
+                box-shadow: 0 0 26px rgba(255,230,0,0.25);
                 min-width: 300px;
                 max-width: 500px;
-                border-radius: 12px;
-                border: 1px solid white;
             }
         }
+        p:first-of-type::first-letter {
+    float: left;
+    font-family: var(--font-pixel);   /* la variable de tu fuente pixel */
+    font-weight: 700;
+    font-size: 58px;
+    line-height: 0.9;
+    margin: 4px 10px 0 0;
+    color: #FF2D3D;
+    text-shadow: 0 0 12px rgba(255,45,61,0.6);
+  }
     }
 }
 
