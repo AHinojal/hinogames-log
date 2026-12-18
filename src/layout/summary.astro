@@ -20,17 +20,24 @@ const { year } = Astro.props.data;
     <Head title={`Resumen ${year} — HinoGames`}></Head>
   </head>
 	<body>
-    <Header></Header>
     <div class="container">
-      <header class="summary-header">
-        <div class="title">
-          <h1>RESUMEN {year}</h1>
+      <Header></Header>
+      <div class="container-summary">
+        <header class="summary-header">
+          <div class="title">
+            <span>. . . RESUMEN DEL AÑO . . .</span>
+            <h1>{year}</h1>
+          </div>
+        </header>
+        <div class="summary-body">
+          <article class="summary-article">
+          <!-- Donde se inyecta el Content pasado por el padre -->
+          <slot /> 
+        </article>
+
         </div>
-      </header>
-      <article class="summary-body">
-        <!-- Donde se inyecta el Content pasado por el padre -->
-        <slot /> 
-      </article>
+
+      </div>
     </div>
 	</body>
 </html>

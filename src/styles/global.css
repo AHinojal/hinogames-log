@@ -346,7 +346,7 @@ span {
         }
         p:first-of-type::first-letter {
             float: left;
-            font-family: var(--font-pixel);   /* la variable de tu fuente pixel */
+            font-family: var(--font-pixel);
             font-weight: 700;
             font-size: 58px;
             line-height: 0.9;
@@ -358,51 +358,68 @@ span {
 }
 
 /* Summary style*/
-.summary-header {
-    display: inline-flex;
-    justify-content: center;
-    background-color: rgba(0, 0, 0, 0.4);
-    border: 1px solid white;
-    border-radius: 12px;
-    padding: 20px 20px 18px 20px;
-    text-decoration: none;
-    margin-bottom: 20px;
-    .title {
-        display: inline-flex;
-        align-items: center;
-        h1 {
-            padding-bottom: 5px;
-        }
-        .stars{
-            .star {
-                display: inline-flex;
-                margin: 0 2px;
-                background-color: var(--platform-color, white);
-                -webkit-mask-image: var(--icon);
-                mask-image: var(--icon);
-                -webkit-mask-size: contain;
-                mask-size: contain;
-                -webkit-mask-repeat: no-repeat;
-                mask-repeat: no-repeat;
+.container-summary {
+    display: grid;
+    background: repeating-linear-gradient(0deg, rgba(255,255,255,0.04) 0, rgba(255,255,255,0.04) 1px, transparent 1px, transparent 3px);
+    .summary-header {
+        position: relative;
+        margin: 20px auto 0;
+        padding: 0 24px;
+        box-sizing: border-box;
+        .title {
+            background: repeating-linear-gradient(0deg,rgba(0,0,0,0.22) 0,rgba(0,0,0,0.22) 1px,transparent 1px,transparent 3px);
+            position: relative;
+            border: 3px solid #FFE600;
+            box-shadow: 0 0 28px rgba(255,230,0,0.35);
+            padding: 34px 30px;
+            text-align: center;
+            overflow: hidden;
+            span {
+                font-family: var(--font-press-start);
+                font-size: 10px;
+                color: #FF2D3D;    
+            }
+            h1 {
+                font-family: var(--font-press-start);
+                font-size: 64px;
+                color: #FFE600;
+                text-shadow: 0 0 18px rgba(255,230,0,0.4), 5px 5px 0 #FF2D3D;
+                margin-top: 12px;
             }
         }
     }
-}
-.summary-body {
-    display: grid;
-    gap: 20px;
-    background-color: rgba(0, 0, 0, .4);
-    border: 1px solid white;
-    border-radius: 12px;
-    padding: 20px;
-    p {
-        font-size: 18px;
-        font-family: var(--font-poppins);
-        img {
-            min-width: 200px;
-            max-width: 300px;
-            border-radius: 12px;
+    .summary-body {
+        position: relative;
+        margin: 20px auto 0;
+        padding: 0 24px;
+        box-sizing: border-box;
+        .summary-article {
+            display: grid;
+            gap: 20px;
+            background-color: rgba(0, 0, 0, .4);
             border: 1px solid white;
+            border-radius: 12px;
+            padding: 20px;
+            p {
+                font-size: 18px;
+                font-family: var(--font-space-grotesk);
+                p:first-of-type::first-letter {
+                    float: left;
+                    font-family: var(--font-pixel);   /* la variable de tu fuente pixel */
+                    font-weight: 700;
+                    font-size: 58px;
+                    line-height: 0.9;
+                    margin: 4px 10px 0 0;
+                    color: #FF2D3D;
+                    text-shadow: 0 0 12px rgba(255,45,61,0.6);
+                }
+                img {
+                    min-width: 200px;
+                    max-width: 300px;
+                    border-radius: 12px;
+                    border: 1px solid white;
+                }
+            }
         }
     }
 }
@@ -561,12 +578,14 @@ span {
         }
     }
     .summary-body {
-        p {
-            font-size: 14px;
-            img {
-                max-width: 300px;
-                border-radius: 12px;
-                border: 1px solid white;
+        .summary-article {
+            p {
+                font-size: 14px;
+                img {
+                    max-width: 300px;
+                    border-radius: 12px;
+                    border: 1px solid white;
+                }
             }
         }
     }
@@ -737,15 +756,17 @@ span {
     }
 
     /* Summary style */
-    .summary-header {
-        h1 {
-            margin: 0 20px;
+    .container-summary{
+        .summary-header {
+            min-width: 950px;
+            h1 {
+                margin: 0 20px;
+            }
         }
-        .stars{
-            .star {
-                width: 30px;
-                height: 30px;
-                margin: 0 2px;
+        .summary-article {
+            max-width: 900px;
+            .summary-body {
+                
             }
         }
     }
