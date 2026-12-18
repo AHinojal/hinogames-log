@@ -475,7 +475,6 @@ span {
                 font-size: 26px;
             }        
         }
-
     }
 
     .list-summaries {
@@ -595,12 +594,24 @@ span {
             box-shadow: 0 0 0 #FF2D3D,0 0 14px rgba(255,45,61,.6);
         }
     }
-    .summary-card{
+    .summary-card {
         &:hover {
-            
+            transition: transform .12s steps(3),box-shadow .12s steps(3),background-color .12s steps(3);
+            transform: translateY(-4px);
+            background: rgba(255,230,0,.08);
+            box-shadow: 0 0 34px rgba(255,230,0,.65);
+            .info {
+                background: repeating-linear-gradient(0deg,rgba(0,0,0,0.22) 0,rgba(0,0,0,0.22) 1px,transparent 1px,transparent 3px);
+                span {
+                    color: #FFE600;
+                }
+            } 
         }
         &:active {
-            
+            transition: transform .12s steps(3),box-shadow .12s steps(3),background-color .12s steps(3);
+            transform: translateY(0);
+            background: rgba(255,230,0,.2);
+            box-shadow: 0 0 12px rgba(255,230,0,.3);
         }
     }
 }
