@@ -23,18 +23,13 @@ export default defineConfig({
     },
     {
       provider: fontProviders.fontsource(),
-      name: "Poppins",
-      cssVariable: "--font-poppins"
-    },
+      name: "Press Start 2P",
+      cssVariable: "--font-press-start"
+    },    
     {
       provider: fontProviders.fontsource(),
-      name: "Titan One",
-      cssVariable: "--font-titan"
+      name: "Space Grotesk",
+      cssVariable: "--font-space-grotesk"
     },
-    {
-      provider: fontProviders.fontsource(),
-      name: "Galindo",
-      cssVariable: "--font-galindo"
-    }
   ]
 });

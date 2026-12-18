@@ -22,21 +22,23 @@ sortedReviews.map((r) => listYears.add(r.data.finishedAt.getFullYear()));
 		<Head/>
 	</head>
 	<body>
-		<Header></Header>
-		<div class="navbar">
-			<Navbar listYears={listYears}></Navbar>
-		</div>
-		<div data-section="reviews" class="list-games">
-			{sortedReviews.map((game) => (
-					<Card game={game}></Card>
-				))
-			}
-		</div>		
-		<div data-section="summaries" class="list-summaries">
-			{summaries.map((game) => (
-					<SummaryCard game={game}></SummaryCard>
-				))
-			}
+		<div class="container">
+			<Header></Header>
+			<div class="navbar">
+				<Navbar listYears={listYears}></Navbar>
+			</div>
+			<div data-section="reviews" class="list-games">
+				{sortedReviews.map((game) => (
+						<Card game={game}></Card>
+					))
+				}
+			</div>		
+			<div data-section="summaries" class="list-summaries">
+				{summaries.map((game) => (
+						<SummaryCard game={game}></SummaryCard>
+					))
+				}
+			</div>
 		</div>
 	</body>
 </html>
